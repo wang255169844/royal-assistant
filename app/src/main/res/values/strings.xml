@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">皇家助手 Next</string>
+    <string name="accessibility_service_label">皇家助手无障碍操作服务</string>
+    <string name="accessibility_service_description">用于在用户主动启动任务时执行屏幕点击与滑动手势，不包含任何后台静默采集或广告行为。</string>
+</resources>

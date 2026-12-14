@@ -1,0 +1,61 @@
+{
+  "id": "default_1080x2400",
+  "name": "默认 1080x2400 竖屏模板 (可导入覆盖)",
+  "referenceWidth": 1080,
+  "referenceHeight": 2400,
+  "points": {
+    "battle.start": { "x": 0.50, "y": 0.78, "jitterRadiusPx": 12 },
+    "common.confirm": { "x": 0.50, "y": 0.64, "jitterRadiusPx": 10 },
+    "common.close": { "x": 0.88, "y": 0.16, "jitterRadiusPx": 8 },
+    "guard.reconnect": { "x": 0.50, "y": 0.58, "jitterRadiusPx": 10 },
+    "deploy.spell_left_tower": { "x": 0.25, "y": 0.28, "jitterRadiusPx": 10 },
+    "deploy.spell_right_tower": { "x": 0.75, "y": 0.28, "jitterRadiusPx": 10 },
+    "deploy.center_building": { "x": 0.50, "y": 0.54, "jitterRadiusPx": 8 },
+    "deploy.bridge_left": { "x": 0.25, "y": 0.48, "jitterRadiusPx": 10 },
+    "deploy.bridge_right": { "x": 0.75, "y": 0.48, "jitterRadiusPx": 10 },
+    "deploy.backline_left": { "x": 0.25, "y": 0.72, "jitterRadiusPx": 10 },
+    "deploy.backline_right": { "x": 0.75, "y": 0.72, "jitterRadiusPx": 10 },
+    "battle.hero_skill_left": { "x": 0.12, "y": 0.78, "jitterRadiusPx": 6 },
+    "battle.hero_skill_right": { "x": 0.88, "y": 0.78, "jitterRadiusPx": 6 }
+  },
+  "regions": {
+    "battle.hand_cards": { "left": 0.20, "top": 0.80, "right": 0.92, "bottom": 0.94 },
+    "battle.elixir_bar": { "left": 0.22, "top": 0.94, "right": 0.92, "bottom": 0.98 }
+  },
+  "templates": {
+    "lobby.battle_button": {
+      "key": "lobby.battle_button",
+      "assetPath": "templates/lobby_battle.png",
+      "searchRegion": { "left": 0.20, "top": 0.65, "right": 0.80, "bottom": 0.88 },
+      "threshold": 0.85
+    },
+    "guard.disconnect": {
+      "key": "guard.disconnect",
+      "assetPath": "templates/guard_disconnect.png",
+      "searchRegion": { "left": 0.15, "top": 0.30, "right": 0.85, "bottom": 0.70 },
+      "threshold": 0.85
+    },
+    "battle.end_confirm": {
+      "key": "battle.end_confirm",
+      "assetPath": "templates/battle_end_confirm.png",
+      "searchRegion": { "left": 0.25, "top": 0.70, "right": 0.75, "bottom": 0.95 },
+      "threshold": 0.85
+    }
+  },
+  "colorChecks": {
+    "state.in_battle": {
+      "key": "state.in_battle",
+      "anchors": [
+        { "x": 0.18, "y": 0.95, "expectedHexRgb": "#D93BFF", "tolerance": 30 }
+      ],
+      "tapAnchorIndex": 0
+    }
+  },
+  "ocrRegions": {
+    "ocr.popup_text": {
+      "key": "ocr.popup_text",
+      "region": { "left": 0.10, "top": 0.25, "right": 0.90, "bottom": 0.75 },
+      "expectedKeywords": ["重新登录", "连接中断", "确定", "关闭", "更新"]
+    }
+  }
+}
